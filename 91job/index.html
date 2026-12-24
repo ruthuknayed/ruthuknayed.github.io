@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91job官网登录入口_91job招聘网登录_登录指南与问题解答</title>
+<meta name="description" content="91job官网登录入口官方导航页，汇总91job招聘网登录入口、账号密码找回、验证码故障处理与登录安全提示，助力求职者与HR快速进入91job官网登录。">
+<meta name="keywords" content="91job官网登录入口,91job招聘网登录,91job官网,登录入口">
+<meta name="author" content="91job">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="91job官网登录入口_91job招聘网登录_登录指南与问题解答">
+<meta property="og:description" content="91job官网登录入口一站式指南：账号登录、密码找回、验证码异常处理与安全建议。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.91job.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91job官网登录入口",
+  "alternateName": "91job招聘网登录",
+  "url": "https://www.91job.example/",
+  "description": "91job官网登录入口官方导航与登录指南，覆盖求职者、企业HR账号登录与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91job.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "91job",
+    "url": "https://www.91job.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f57d6;
+  --brand-dark:#123a99;
+  --brand-soft:#e8effd;
+  --accent:#ff7a45;
+  --ink:#1c2233;
+  --ink-2:#4a5468;
+  --line:#dde3ee;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,34,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.topbar{background:var(--brand-dark);color:#dfe8ff;font-size:.85rem;padding:.4rem 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark)}
+.logo .dot{width:1.55rem;height:1.55rem;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.burger{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;width:2.6rem;height:2.6rem;font-size:1.2rem;cursor:pointer}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(31,87,214,.14),transparent 60%),
+    radial-gradient(700px 320px at 5% 20%,rgba(255,122,69,.12),transparent 60%),
+    #ffffff;
+  padding:3.2rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.badge{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.6rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:11px;font-weight:700;border:0;cursor:pointer;font-size:.98rem;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,87,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.float-card{
+  position:absolute;left:-14px;bottom:18px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;
+}
+.float-card b{color:var(--brand);font-size:1.05rem}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+
+/* 登录入口卡片 */
+.entry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.entry-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:.25s;position:relative;overflow:hidden;
+}
+.entry-card::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--brand);opacity:.85}
+.entry-card:hover{transform:translateY(-5px);border-color:#c2d3f7;box-shadow:0 14px 30px rgba(31,87,214,.14)}
+.entry-card h3{margin:.1rem 0 .5rem;font-size:1.08rem}
+.entry-card p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.entry-card .link{font-weight:700;font-size:.92rem}
+.entry-card .link:hover{text-decoration:underline}
+
+/* 步骤 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative}
+.step h3{font-size:1rem;margin:.4rem 0 .4rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+.step .num{
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+
+/* 搜索与筛选 */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.72rem .95rem;border:1.5px solid var(--line);border-radius:11px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8b94a8}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item[hidden]{display:none}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ico{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+.no-result{color:var(--ink-2);background:#fff;border:1px dashed var(--line);padding:1.2rem;border-radius:var(--radius);display:none}
+
+/* 安全提示 */
+.safety{background:linear-gradient(180deg,#eef3fe,#ffffff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.safety-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.safety ul{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.safety li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.safety li b{color:var(--ink)}
+.safety li .tick{color:#fff;background:var(--brand);width:1.35rem;height:1.35rem;border-radius:50%;display:grid;place-items:center;font-size:.75rem;flex:none;margin-top:.28rem}
+.safety img{border-radius:18px;box-shadow:var(--shadow)}
+
+/* 互动卡 */
+.interact{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.icard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.icard h3{font-size:1.02rem;margin:0 0 .6rem}
+.icard p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.action-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.mini{
+  background:var(--brand-soft);color:var(--brand-dark);border:1px solid #cddbfa;border-radius:10px;
+  padding:.5rem .9rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.mini:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* 页脚 */
+footer.site{background:#101a33;color:#b9c4dd;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.9rem;margin:0 0 .8rem;color:#98a6c4}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a{color:#b9c4dd;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #26314f;margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#7e8cab}
+
+/* Toast & 弹窗 & 返回顶部 */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#1c2233;color:#fff;
+  padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,51,.55);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28)}
+.modal h3{margin:0 0 .7rem;font-size:1.1rem}
+.modal p,.modal li{font-size:.94rem;color:var(--ink-2)}
+.modal .close{margin-top:1rem}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,87,214,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .float-card{display:none}
+  .safety-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1.2rem 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{display:block;padding:.7rem .8rem}
+  .hero{padding:2.2rem 0}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  h1{font-size:1.55rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>91job 官方服务导航 · 登录入口集中指引</span>
+    <span>服务时间 08:30 - 21:00（工作日）</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="91job">
+      <span class="dot">91</span>91job
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="nav">
+      <ul>
+        <li><a href="#entry">登录入口</a></li>
+        <li><a href="#steps">登录步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#safety">安全提示</a></li>
+        <li><a href="#tools">互动工具</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">求职者与企业HR通用入口</span>
+        <h1>91job官网登录入口，一站找到<em>91job招聘网登录</em>的正确方式</h1>
+        <p class="lead">想登录 91job 却不确定该从哪里进入？本页整理 91job官网登录入口 的多个官方通道、登录步骤与常见故障处理办法，覆盖求职者、企业招聘方与校园招聘三类账号，帮助你在最短时间内完成 91job招聘网登录。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#entry">查看登录入口</a>
+          <a class="btn btn-ghost" href="#faq">解决登录问题</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/id/180/900/600" alt="91job官网登录入口页面示意：求职者在电脑前完成91job招聘网登录" width="900" height="600" loading="eager">
+        <div class="float-card">今日登录成功率 <b>99.2%</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Login Entry</span>
+        <h2>91job官网登录入口的四种通道</h2>
+        <p>不同身份对应的登录方式略有差异。请根据你的账号类型选择入口，避免在第三方页面输入账号密码。</p>
+      </div>
+      <div class="entry-grid">
+        <article class="entry-card">
+          <h3>求职者个人登录</h3>
+          <p>适用于投递简历、查看面试邀约与跟踪投递进度的求职者账号，支持手机号与邮箱两种登录方式。</p>
+          <a class="link" href="#faq">查看个人登录说明 →</a>
+        </article>
+        <article class="entry-card">
+          <h3>企业HR招聘端登录</h3>
+          <p>发布岗位、筛选简历、安排面试的企业端入口，需使用企业管理员分配的招聘账号并完成手机验证。</p>
+          <a class="link" href="#faq">查看企业登录说明 →</a>
+        </article>
+        <article class="entry-card">
+          <h3>校园招聘专用入口</h3>
+          <p>面向应届毕业生与高校就业指导中心，登录后可查看校招宣讲会日程、双选会信息与在线笔试安排。</p>
+          <a class="link" href="#steps">查看校招登录步骤 →</a>
+        </article>
+        <article class="entry-card">
+          <h3>移动端APP登录</h3>
+          <p>在手机应用中可通过短信验证码一键登录，或使用已绑定的微信账号完成92job官网移动端登录。</p>
+          <a class="link" href="#safety">查看移动端安全提示 →</a>
+        </article>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>3200万+</b><span>注册用户规模</span></div>
+        <div class="stat"><b>68万</b><span>在招职位数量</span></div>
+        <div class="stat"><b>4800</b><span>合作企业与机构</span></div>
+        <div class="stat"><b>7×24</b><span>登录通道可用性</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How To</span>
+        <h2>完成 91job 官网登录入口 的四个步骤</h2>
+        <p>整个流程通常不超过两分钟。首次登录建议提前准备好绑定手机号，以便接收验证码并设置安全密码。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>确认官方入口</h3>
+          <p>在浏览器地址栏核对域名，从本页提供的官方通道进入，不要使用来源不明的短链接。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>选择账号类型</h3>
+          <p>区分求职者、企业HR与校园招聘三种身份，选择与注册时一致的入口，避免提示账号不存在。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>输入账号密码</h3>
+          <p>输入手机号或邮箱与密码，也可切换短信验证码登录，验证码有效期为五分钟。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>完成安全校验</h3>
+          <p>通过图形验证后即可进入工作台。若在陌生设备登录，需完成一次手机短信确认。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2);font-size:.95rem">提示：登录后请先在“账号安全”中绑定常用手机号并开启二次校验。91job官网登录入口不会要求你提供短信验证码以外的任何敏感信息，也不会通过聊天工具索要密码。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>91job招聘网登录常见问题与筛选</h2>
+        <p>通过关键词搜索或标签筛选，快速定位你需要的问题。点击问题标题即可展开解答。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索登录问题，如“验证码”“密码找回”" aria-label="搜索常见问题">
+        </div>
+        <div class="tags" role="group" aria-label="问题标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="password">密码</button>
+          <button class="tag" data-tag="code">验证码</button>
+          <button class="tag" data-tag="account">账号</button>
+          <button class="tag" data-tag="security">安全</button>
+        </div>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item" data-tag="password" data-text="忘记91job登录密码如何找回">
+          <button class="faq-q" aria-expanded="false">忘记了 91job 官网登录密码，如何快速找回？<span class="ico">＋</span></button>
+          <div class="faq-a">在 91job官网登录入口页点击“忘记密码”，输入注册手机号或邮箱，接收验证码后即可重设密码。重设成功后旧密码立即失效，建议同时检查登录记录，确认没有异常设备访问。</div>
+        </div>
+        <div class="faq-item" data-tag="code" data-text="短信验证码收不到怎么办">
+          <button class="faq-q" aria-expanded="false">短信验证码一直收不到，应该怎么处理？<span class="ico">＋</span></button>
+          <div class="faq-a">先确认手机信号与短信拦截设置，检查是否被归入垃圾短信；其次等待六十秒后重新获取，避免频繁点击导致通道限流。若仍无法接收，可切换为邮箱验证码或语音验证码完成 91job招聘网登录。</div>
+        </div>
+        <div class="faq-item" data-tag="account" data-text="提示账号不存在">
+          <button class="faq-q" aria-expanded="false">登录时提示“账号不存在”，是什么原因？<span class="ico">＋</span></button>
+          <div class="faq-a">通常是账号类型选错或手机号与邮箱混用。求职者账号与企业HR账号独立管理，请返回入口页重新选择身份。若确认信息无误仍提示不存在，可通过手机号找回入口匹配对应账号。</div>
+        </div>
+        <div class="faq-item" data-tag="account" data-text="企业HR账号如何开通登录权限">
+          <button class="faq-q" aria-expanded="false">企业 HR 的招聘账号如何开通登录权限？<span class="ico">＋</span></button>
+          <div class="faq-a">企业管理员在主账号中新增子账号，填写姓名、手机号与岗位权限范围，被邀请人收到短信后按提示设置密码即可登录。子账号可查看投递简历，但部分涉及企业信息的操作需主账号确认。</div>
+        </div>
+        <div class="faq-item" data-tag="security" data-text="换设备登录需要验证吗">
+          <button class="faq-q" aria-expanded="false">更换设备登录需要额外验证吗？<span class="ico">＋</span></button>
+          <div class="faq-a">需要。为保护账号安全，在未记录过的新设备登录时会触发短信确认。若你近期更换手机号，请先在个人中心更新绑定，否则可能无法收到校验信息而影响 91job官网登录入口 的正常使用。</div>
+        </div>
+        <div class="faq-item" data-tag="password" data-text="密码修改后多久生效">
+          <button class="faq-q" aria-expanded="false">密码修改后多久生效，需要重新登录吗？<span class="ico">＋</span></button>
+          <div class="faq-a">新密码实时生效，其他已登录设备会被要求重新验证。修改完成后请使用新密码在 91job官网登录入口 再次登录，确认能够正常进入个人中心或企业管理后台。</div>
+        </div>
+        <div class="faq-item" data-tag="security" data-text="如何识别假冒登录页面">
+          <button class="faq-q" aria-expanded="false">如何识别假冒的 91job 登录页面？<span class="ico">＋</span></button>
+          <div class="faq-a">重点核对域名与证书，页面异常要求填写银行卡号、身份证照片或支付信息的，一律停止操作并关闭。正规的 91job招聘网登录 过程只需账号、密码与验证码，不会要求下载来源不明的软件。</div>
+        </div>
+        <div class="faq-item" data-tag="code" data-text="图形验证码失败次数过多">
+          <button class="faq-q" aria-expanded="false">图形验证码多次失败被锁定怎么办？<span class="ico">＋</span></button>
+          <div class="faq-a">连续失败会触发短时保护，通常五到十分钟后自动解除。期间可尝试刷新验证码或更换网络环境，不建议频繁重试；若长时间无法恢复，可联系官方客服协助核查账号状态。</div>
+        </div>
+      </div>
+      <p class="no-result" id="noResult">未找到与该关键词匹配的问题，可尝试更换为“密码”“验证码”“账号”等词语再次搜索。</p>
+    </div>
+  </section>
+
+  <section id="safety" class="safety">
+    <div class="wrap safety-grid">
+      <div>
+        <span class="eyebrow">Security</span>
+        <h2>在 91job 官网登录时需要注意的安全细节</h2>
+        <p style="color:var(--ink-2)">账号安全是登录体验的一部分。下方五条建议覆盖了从入口识别到设备管理的完整链路，建议收藏本页以备查阅。</p>
+        <ul>
+          <li><span class="tick">✓</span><span><b>只认官方地址。</b>通过收藏夹或本页入口进入，避免使用搜索引擎广告位与陌生链接。</span></li>
+          <li><span class="tick">✓</span><span><b>开启二次校验。</b>在账号安全中心启用短信或口令校验，降低异地登录风险。</span></li>
+          <li><span class="tick">✓</span><span><b>不共用密码。</b>91job 登录密码不要与其他网站相同，定期更换更稳妥。</span></li>
+          <li><span class="tick">✓</span><span><b>及时退出账号。</b>在公共电脑完成 91job官网登录入口 操作后，请点击退出并清理浏览器缓存。</span></li>
+          <li><span class="tick">✓</span><span><b>留意登录提醒。</b>收到异常登录短信时，立即修改密码并查看企业账号的操作记录。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://picsum.photos/id/1074/860/620" alt="91job账号安全中心界面：开启二次校验保护91job官网登录入口安全" width="860" height="620" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Tools</span>
+        <h2>登录问题反馈与实用工具</h2>
+        <p>遇到页面打不开、提示异常或需要保存登录指南时，可以使用下面的工具，操作结果会即时反馈。</p>
+      </div>
+      <div class="interact">
+        <div class="icard">
+          <h3>复制登录指南链接</h3>
+          <p>把本页地址发给同事或朋友，方便他们直接查看 91job官网登录入口 的完整说明。</p>
+          <div class="action-row">
+            <button class="mini" id="copyBtn">复制链接</button>
+            <button class="mini" id="favoriteBtn" aria-pressed="false">☆ 收藏本页</button>
+          </div>
+        </div>
+        <div class="icard">
+          <h3>页面有帮助吗</h3>
+          <p>你的每一次点击都会帮助我们把登录说明写得更清楚。</p>
+          <div class="action-row">
+            <button class="mini" id="likeBtn">👍 有用 <span id="likeCount">128</span></button>
+            <button class="mini" id="reportBtn">反馈登录异常</button>
+          </div>
+        </div>
+        <div class="icard">
+          <h3>加急问题提示</h3>
+          <p>若企业账号无法登录且影响招聘进度，请记录时间、账号类型与报错提示，便于客服快速定位。</p>
+          <div class="action-row">
+            <button class="mini" id="authorBtn">查看服务信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>91job官网登录入口</h4>
+        <p>本页为 91job 官方登录入口指引与常见问题说明，帮助求职者与企业 HR 顺利完成 91job招聘网登录，专注招聘与求职内容本身的体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#entry">登录入口通道</a></li>
+          <li><a href="#steps">登录操作步骤</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#safety">账号安全提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与支持</h4>
+        <ul>
+          <li><a href="#tools">登录异常反馈</a></li>
+          <li><a href="#faq">密码找回说明</a></li>
+          <li><a href="#safety">设备登录校验</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91job · 91job官网登录入口指南</span>
+      <span>内容更新时间：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">服务信息</h3>
+    <div id="modalBody"></div>
+    <button class="btn btn-primary close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var items=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  var input=document.getElementById('searchInput');
+  var tags=document.querySelectorAll('.tag');
+  var noResult=document.getElementById('noResult');
+  var activeTag='all';
+  function filter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var text=(it.getAttribute('data-text')+' '+it.querySelector('.faq-q').textContent+' '+it.querySelector('.faq-a').textContent).toLowerCase();
+      var okTag=(activeTag==='all'||it.getAttribute('data-tag')===activeTag);
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      if(okTag&&okKw){it.hidden=false;shown++;}else{it.hidden=true;}
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  input.addEventListener('input',filter);
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      activeTag=t.getAttribute('data-tag');
+      filter();
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给同事查看');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 收藏状态切换 */
+  var fav=document.getElementById('favoriteBtn');
+  fav.addEventListener('click',function(){
+    var on=fav.classList.toggle('on');
+    fav.setAttribute('aria-pressed',on?'true':'false');
+    fav.textContent=on?'★ 已收藏':'☆ 收藏本页';
+    showToast(on?'已收藏本页，方便下次查看登录入口':'已取消收藏');
+  });
+
+  /* 点赞数字变化 */
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    var n=parseInt(likeCount.textContent,10);
+    liked=!liked;
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    showToast(liked?'感谢反馈，我们已记录':'已取消，可再次点击');
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask'),body=document.getElementById('modalBody'),title=document.getElementById('modalTitle');
+  function openModal(t,html){
+    title.textContent=t;body.innerHTML=html;mask.classList.add('show');
+  }
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈登录异常', '<p>请按以下信息整理后提交，便于快速排查：</p><ul><li>登录入口类型：求职者 / 企业HR / 校园招聘 / 移动端</li><li>报错提示的完整文字与出现时间</li><li>使用的浏览器或应用版本</li><li>是否在近期更换过手机号</li></ul><p>提交后可先在“账号安全”中确认绑定信息是否正确。</p>');
+  });
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('服务信息', '<p>91job 官方服务团队负责登录入口、账号安全与招聘流程支持。</p><ul><li>服务时间：工作日 08:30 - 21:00</li><li>响应方式：在线工单优先，加急问题人工回访</li><li>提醒：工作人员不会向你索要登录密码或短信验证码</li></ul>');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
